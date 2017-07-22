@@ -69,7 +69,7 @@ body.createFixture(fixtureDef)
 circleShape.dispose()
 ```
 
-**With** the body builder, it's a lot easier. To start off, all builders are completely reusable after calling `#build`.
+**With** the body builder, it's a lot easier. To start off, all builders are reusable after calling `#build`.
 ```kotlin
 val builder: BodyBuilder = BodyBuilder(world)
 val bodyDefBuilder: BodyDefBuilder = BodyDefBuilder()
