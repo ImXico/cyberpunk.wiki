@@ -1,4 +1,3 @@
-## Camera
 Currently, the [`camera`]() extension provides a few different camera styles ready to be used. Here are some samples:
 
 ### Camera Styles
