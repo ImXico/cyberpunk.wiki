@@ -1,8 +1,8 @@
 ## Contents
 1. [State Management](#state-management)
-2. [Transitions]()
-3. [World Coordinates]()
-4. [The Base Application]()
+2. [Transitions](#transitions)
+3. [World Coordinates](#world-coordinates)
+4. [The Base Application](#base-application)
 
 Punk offers a fairly simple and clean API, which makes it easy to use the. Throughout this Wiki page, you'll get to know all of the essential parts of the [`core`](http://www.google.pt) package.
 
