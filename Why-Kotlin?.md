@@ -1,5 +1,3 @@
-## Why Kotlin?
-
 Although this started out as a pure Java project, I decided to rewrite it in Kotlin. I've been a big fan of the language for a while, and seeing it [mature this much](https://blog.jetbrains.com/kotlin/2017/05/kotlin-on-android-now-official/) made me think that would be a good step to do it. If you haven't taken a look, I'd strongly suggest you [doing so](https://kotlinlang.org/). But even with Java, you'll be granted total access to the whole API, so don't worry!
 
 ### Migration to Kotlin - Mini Postmortem
