@@ -128,7 +128,7 @@ StateManager.setup(camera, viewport)
 StateManager.go(mainMenu)
 ```
 
-That's it for the `create` method! Now, the `render` method is very simple:
+That's it for the `#create` method! Now, the `#render` method is very simple:
 
 ```kotlin
 override fun render() {
