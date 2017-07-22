@@ -31,7 +31,7 @@ ImageManager.disposeAtlas("mypack")
 ```
 
 ### ImageHelper
-Grants a bunch of positioning utilities for your images. All functions of this mini extension return [`Vector2`]() objects.
+The [`ImageHelper`]() grants a bunch of positioning utilities for your images. All functions of this mini extension return [`Vector2`]() objects.
 
 To center an image on the screen, you'd call:
 ```kotlin
