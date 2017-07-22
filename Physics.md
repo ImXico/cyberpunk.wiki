@@ -55,7 +55,7 @@ This is how, in Box2D, we'd generally create a dynamic circle-shaped body, given
 ```kotlin
 val bodyDef: BodyDef = BodyDef().apply {
   type = BodyDef.BodyType.DynamicBody
-  position = Vector2(100f, 100f)
+  position = Vector2(20f, 30f)
 }
 val circleShape: CircleShape = CircleShape().apply {
   radius = 5f
@@ -78,7 +78,7 @@ val fixtureDefBuilder: FixtureDefBuilder = FixtureDefBuilder()
 
 With that in mind, to reproduce the creation process above, all we have to do is this:
 ```kotlin
-var bodyDef: BodyDef = bodyDefBuilder.position(100f, 100f).type(BodyDef.BodyType.DynamicBody)
+var bodyDef: BodyDef = bodyDefBuilder.position(20f, 30f).type(BodyDef.BodyType.DynamicBody)
 var fixDef: FixtureDef = fixtureDefBuilder.circle(5f).restitution(0.7f)
 builder.withBodyDef(bodyDef).withFixtureDef(fixDef).build()
 ```
