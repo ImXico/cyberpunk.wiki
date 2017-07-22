@@ -4,9 +4,7 @@ The [`physics `]() extension is a small wrapper around [libGDX' Box2D](https://g
 - [PhysicsWorld](#physicsworld)
 - [PhysicsConfig](#physicsconfig)
 - [PhysicsDebugger](#physicsdebugger)
-- [BodyBuilder](#bodybuilder)
-- [BodyDefBuilder](#bodydefbuilder)
-- [FixtureDefBuilder](#fixturedefbuilder)
+- [Builders](#builders)
 
 ### PhysicsUtility
 The [`PhysicsUtility`]() class contains utility conversion methods: from Box2D units to pixels and from pixels to Box2D units. By using a pixels-to-meters conversion metric, we can **keep thinking in pixels**, which is pretty useful! These conversions are done under the hood, meaning that you most *probably* won't need to call any of this class' methods.
@@ -42,7 +40,7 @@ Besides having an instance of [`Box2DDebugRenderer`]() and calling its render me
 
 This class only used internally in the [`PhysicsWorld`](), meaning that you won't need to interact directly with any of its functions.
 
-### BodyBuilder
+### Builders
 
 The [`BodyBuilder`]() lets you build a customizable [`Body`](), with one [`BodyDef`]() and one or more [`FixtureDef`]().
 
