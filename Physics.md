@@ -50,7 +50,7 @@ It's important to note that the [`BodyBuilder`]() constructor takes in a [`Physi
 
 This is how, in Box2D, we'd generally create a dynamic circle-shaped body, given a position, radius and restitution:
 
-**Without** the body builder it rather unpractical and looks pretty messy:
+**Without** the body builder it's rather unpractical and doesn't look too friendly:
 
 ```kotlin
 val bodyDef: BodyDef = BodyDef().apply {
